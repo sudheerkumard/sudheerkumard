@@ -16,7 +16,7 @@ Founder &amp; builder of the **RAT Flea Cyber** product family — open-source a
 
 ## About
 
-I build security platforms that operators can actually run. My work spans two worlds that rarely meet: **OT/IIoT critical infrastructure** (where a wrong command can stop a plant) and **modern software supply chains** (where a wrong dependency can stop a company). The RAT Flea Cyber family is the bridge — one brand, one design language, one honest capability status for everything.
+I build security platforms that operators can actually run. My work spans worlds that rarely meet: **IT/OT/IIoT Cyber Security & critical infrastructure** (where a wrong command can stop a plant) and **modern software supply chains** (where a wrong dependency can stop a company). The RAT Flea Cyber family is the bridge — one brand, one design language, one honest capability status for everything.
 
 - **Focus:** OT/IIoT SIEM + SOAR, DevSecOps CNAPP, authorized penetration testing, threat modelling, security education.
 - **Approach:** safety invariants enforced in code, config-driven engines, air-gapped by default, honest capability status (implemented / validated / planned / commercial).
