@@ -23,6 +23,25 @@ I build security platforms that operators can actually run. My work spans worlds
 - **Stack:** Python · FastAPI · React/TypeScript · PostgreSQL · OpenSearch · Docker · Kubernetes.
 - **Open source:** Apache-2.0 (Cortex community) and AGPL-3.0 (DevSecOps community). Enterprise editions add scale, governance and integration.
 
+## Start here
+
+Three products, one story. Pick where your risk is.
+
+```text
+nervve-devsecops  ->  Rat-Flea-PenTest  ->  ratflea-cortex
+(scan IT/cloud)      (prove real risk)      (detect & respond OT/IIoT)
+        \                  |                  /
+         +---- one asset inventory, one risk score ----+
+```
+
+| Step | Product | What it does | Start |
+| --- | --- | --- | --- |
+| 1 | **RAT Flea DevSec** | Scan code, dependencies, secrets, IaC, containers and cloud. 17 engines and one policy gate. | [nervve-devsecops](https://github.com/sudheerkumard/nervve-devsecops) · [docs](https://devsec.ratfleacyber.com) |
+| 2 | **RAT Flea PenTest** | Prove the risk with scope-gated testing, evidence-based validation and reports. | [Rat-Flea-PenTest](https://github.com/sudheerkumard/Rat-Flea-PenTest) |
+| 3 | **RAT Flea Cortex** | Detect, correlate and respond safely in OT, IIoT and IoT. 8 engines, 261 detections, 812 protocols. | [ratflea-cortex](https://github.com/sudheerkumard/ratflea-cortex) |
+
+**Try it now:** Cortex in about 10 minutes with Docker. DevSec in 60 seconds with `./demo/start-demo.sh`. PenTest with `docker compose up --build`.
+
 ## Product family
 
 | Product | What it does | Edition | Repo |
